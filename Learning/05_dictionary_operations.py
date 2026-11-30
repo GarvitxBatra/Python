@@ -7,13 +7,19 @@ students = {
 }
 
 print(students.keys())
-marks = print(students.values())
+print(students.values())
+topper =""
 
 new_passed_name = []
-for i in students.values():
-    if i >= 40:
-        new_passed_name.append(i)
+highest_marks = 0
+for name,marks in students.items():
+    if marks >= 40:
+        new_passed_name.append(name)
+    if marks > highest_marks:
+        highest_marks = marks
+        topper = name
+
 
 print(new_passed_name)
-
-print(max(marks))
+print(highest_marks)
+print(topper)
